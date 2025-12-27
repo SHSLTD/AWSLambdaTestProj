@@ -1,0 +1,7 @@
+src/Granite.Web.API.PR.Patient/obj/
+src/Granite.Web.API.PR.PatientTests/bin/
+src/Granite.Web.API.PR.Patient/bin/
+src/Granite.Web.API.PR.Patient/.vs/Granite.Web.API.PR.Patient/config/applicationhost.config
+src/Granite.Web.API.PR.PatientTests/obj/
+src/Granite.Web.API.PR.Patient/.vs/*
+
